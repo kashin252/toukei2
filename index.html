@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>統計検定2級 フラッシュカード</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>統計検定2級 対策</h1>
+            <p id="progress">1 / 15</p>
+        </header>
+
+        <div class="card-container" onclick="flipCard()">
+            <div class="card" id="flashcard">
+                <div class="card-face card-front">
+                    <span class="category-tag" id="category">カテゴリ</span>
+                    <p id="question">ここに問題が表示されます</p>
+                    <p class="instruction">タップして裏を見る</p>
+                </div>
+                <div class="card-face card-back">
+                    <p class="answer-label">答え</p>
+                    <p id="answer">ここに答えが表示されます</p>
+                    <p id="explanation" class="explanation">ここに解説が入ります</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button onclick="prevCard()">← 前へ</button>
+            <button onclick="shuffleCards()">シャッフル</button>
+            <button onclick="nextCard()">次へ →</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
